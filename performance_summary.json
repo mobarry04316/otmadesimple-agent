@@ -1,11 +1,16 @@
 {
-  "generated_at": "2026-12-01T05:19:07.557238Z",
-  "posts_analyzed": 166,
+  "generated_at": "2026-12-08T03:53:19.496929Z",
+  "posts_analyzed": 185,
   "top_performers": [
     {
       "topic": "how to use edema management as a skilled OT intervention -- what it includes, how to grade it, and how to document it",
       "hook": "OT students: edema management is a skilled OT intervention -- here's what that actually looks like in practice",
       "stats": "2451 views, 50 saves, 35 follows, 4 shares"
+    },
+    {
+      "topic": "myth vs reality: bilateral coordination problems in school-based OT are a motor issue -- they're actually often a sensory processing or motor planning issue",
+      "hook": "OT students: bilateral coordination in school-based OT isn't just a motor problem",
+      "stats": "2119 views, 33 saves, 35 follows, 1 comments"
     },
     {
       "topic": "how to use neurodevelopmental sequencing to grade posture and movement during ADL training in OT",
@@ -21,11 +26,6 @@
       "topic": "how to use narrative reasoning in OT -- understanding your client's story to guide intervention",
       "hook": "OT students: narrative reasoning is one of the most powerful clinical tools you have -- here's how to actually use it",
       "stats": "564 views, 9 saves, 9 follows, 1 shares"
-    },
-    {
-      "topic": "how to use manual muscle testing (MMT) findings to actually inform your OT intervention -- not just fill in the eval",
-      "hook": "OT students: here's how to take your MMT results off the eval form and into your actual treatment plan",
-      "stats": "2836 views, 65 saves, 27 follows, 3 shares"
     }
   ],
   "underperformers": [
@@ -47,12 +47,12 @@
     {
       "topic": "what to do when a school-based OT client's teacher pulls you aside and says the student 'doesn't really need OT anymore' because they look fine in class",
       "hook": "Fieldwork tip: a teacher just told you your student looks fine -- so do you agree or push back?",
-      "stats": "1142 views, 1 follows, 1 comments"
+      "stats": "1145 views, 1 follows, 1 comments"
     },
     {
       "topic": "what to look for when observing fine motor and in-hand manipulation during a school-based OT evaluation",
       "hook": "struggling to know what to actually watch during a school-based OT fine motor eval?",
-      "stats": "1033 views, 1 saves"
+      "stats": "1035 views, 1 saves"
     }
   ]
 }
