@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:18:43.430992Z",
-  "posts_analyzed": 216,
+  "generated_at": "2026-12-29T00:00:05.792746Z",
+  "posts_analyzed": 227,
   "top_performers": [
     {
       "topic": "how to use edema management as a skilled OT intervention -- what it includes, how to grade it, and how to document it",
@@ -57,15 +57,15 @@
   ],
   "promo_comparison": {
     "promo": {
-      "posts": 6,
-      "avg_views": 507.8,
-      "avg_saves": 4.0,
-      "avg_follows": 2.5
+      "posts": 11,
+      "avg_views": 484.5,
+      "avg_saves": 5.9,
+      "avg_follows": 2.4
     },
     "regular": {
-      "posts": 216,
-      "avg_views": 552.5,
-      "avg_saves": 4.3,
+      "posts": 227,
+      "avg_views": 560.1,
+      "avg_saves": 4.5,
       "avg_follows": 2.5
     }
   }
